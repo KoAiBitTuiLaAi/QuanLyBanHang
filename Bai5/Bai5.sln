@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Grading.GrpcService", "src\Grading.GrpcService\Grading.GrpcService.csproj", "{C2553001-9AF3-4CE3-A7E1-7B7A563C0001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Submission.GrpcApi", "src\Submission.GrpcApi\Submission.GrpcApi.csproj", "{C2553001-9AF3-4CE3-A7E1-7B7A563C0002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Submission.GrpcClient", "src\Submission.GrpcClient\Submission.GrpcClient.csproj", "{C2553001-9AF3-4CE3-A7E1-7B7A563C0003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalcGrpcService", "src\CalcGrpcService\CalcGrpcService.csproj", "{C2553001-9AF3-4CE3-A7E1-7B7A563C0004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalcGrpcClient", "src\CalcGrpcClient\CalcGrpcClient.csproj", "{C2553001-9AF3-4CE3-A7E1-7B7A563C0005}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2553001-9AF3-4CE3-A7E1-7B7A563C0005}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
