@@ -1,0 +1,46 @@
+### 1. Readiness check
+GET http://localhost:5000/
+Accept: application/json
+
+### 2. Submit a full answer (start grading service first)
+POST http://localhost:5000/api/submissions
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":"SV001","answerText":"gRPC dùng hợp đồng Protocol Buffers để sinh mã client và server có kiểu dữ liệu rõ ràng, giao tiếp qua HTTP/2."}
+
+### 3. Submit a short answer
+POST http://localhost:5000/api/submissions
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":"SV001","answerText":"ok"}
+
+### 4. Missing answerText (expected 400)
+POST http://localhost:5000/api/submissions
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":"SV001"}
+
+### 5. Malformed JSON (expected 400)
+POST http://localhost:5000/api/submissions
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":
+
+### 6. Wrong HTTP method (expected 405)
+GET http://localhost:5000/api/submissions
+
+### 7. Stop Grading.GrpcService, then submit (expected 503)
+POST http://localhost:5000/api/submissions
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":"SV001","answerText":"Grading service is stopped."}
+
+### 8. Read persisted history
+GET http://localhost:5000/api/submissions/history?studentId=SV001
+Accept: application/json
+
+### 9. REST-only grading benchmark (same scoring thresholds as the gRPC service)
+POST http://localhost:5000/api/grading
+Content-Type: application/json
+
+{"assignmentId":1,"studentId":"BENCH","answerText":"gRPC dùng hợp đồng Protocol Buffers để sinh mã client và server có kiểu dữ liệu rõ ràng, giao tiếp qua HTTP/2."}
